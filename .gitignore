@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.docx
+*.pdf
+*.ris
+*.bib
+build_report.py
+render_screenshots.ps1

@@ -1,0 +1,4 @@
+=== DAFTAR DATA MAHASISWA ===
+202212056 - Yudha Achmad (Teknik Informatika) | IPK: 4.00
+202212057 - Nasyah Dheamita (Teknik Informatika) | IPK: 3.85
+202212058 - Rizky Pratama (Sistem Informasi) | IPK: 3.40
